@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025875840505",
+    "project_id": "flutteronline-4c215",
+    "storage_bucket": "flutteronline-4c215.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025875840505:android:c5ebccee406eea2fcb4128",
+        "android_client_info": {
+          "package_name": "com.example.flutteronline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeveiCyUnEhZzf-nfdzOKOwkt6RN7Colk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
